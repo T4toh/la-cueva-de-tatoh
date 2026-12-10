@@ -5,3 +5,7 @@ packages:
 
 onlyBuiltDependencies:
   - sharp
+
+# Regla de supply-chain: no instalar versiones con menos de 7 días publicadas,
+# tampoco transitivas. En minutos.
+minimumReleaseAge: 10080
