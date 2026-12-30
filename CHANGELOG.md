@@ -28,6 +28,7 @@ Todos los cambios notables a este proyecto se documentan en este archivo. El for
 
 - **Deployment y La Ciudad de Las Luces en Google Play**, con el perfil de autor en la fila de tiendas. Play no tiene página de autor: el link es la búsqueda por nombre, que hoy todavía no los devuelve.
 - **Post de tModManager**: lo que cambió de la v0.23.4 a la v0.24.0. Lleva la fecha de la release.
+- **WaniKani Censored Eigo**: post en el blog y tarjeta en Proyectos con link a addons.mozilla.org.
 - **Íconos propios de La Cueva y de Comidas**, de la misma familia que tWriter y tModManager. Reemplazan la foto como favicon e íconos de la PWA de perfil-personal y el logo de Angular en comidas; el avatar y el `og:image` siguen con la foto. Fuente en `icon.svg` de cada app.
 
 ### Changed

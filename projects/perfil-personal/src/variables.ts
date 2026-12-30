@@ -191,6 +191,16 @@ export const PROYECTOS: Proyecto[] = [
     tipo: 'web',
   },
   {
+    nombre: 'WaniKani Censored Eigo',
+    descripcion:
+      'Extensión de Firefox que tapa la traducción de las oraciones de ' +
+      'WaniKani, para leer primero el japonés.',
+    url: 'https://addons.mozilla.org/firefox/addon/wanikani-censored-eigo/',
+    icono: 'languages',
+    color: '#aa00aa',
+    tipo: 'web',
+  },
+  {
     nombre: 'Jitendex Parser',
     descripcion:
       'Convierte el diccionario Jitendex a SQLite para consultarlo desde ' +
@@ -418,6 +428,15 @@ export const POSTS: Post[] = [
     descripcion:
       'Va a ser para más juegos que Cyberpunk: chau formato .nx, borrados que ' +
       'no siguen symlinks, Proton desde la app y la v0.24.0.',
+  },
+  {
+    title: 'WaniKani Censored Eigo - Tapar el inglés para leer el japonés',
+    src: 'posts/wanikani-censored-eigo.md',
+    fecha: '30/12/26',
+    tags: ['firefox', 'javascript', 'japones', 'wanikani'],
+    descripcion:
+      'Mi cerebro lee la traducción antes que el japonés y cree que entendió. ' +
+      'Una extensión de Firefox que tapa el inglés de WaniKani hasta que lo pido.',
   },
 ];
 
